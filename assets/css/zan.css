@@ -620,3 +620,26 @@ nav a:hover { color: var(--white); text-decoration: underline; }
 .fees dd.tags { flex-direction: row; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
 #fees .split-head h2 + h3 { margin-top: 0.2em; }
 @media (max-width: 640px) { .fees dd.tags { justify-content: flex-start; } }
+
+/* Language pill: link to the English site (zanpsychology.com) */
+.nav-lang a {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 7px 14px;
+  border: 1.5px solid rgba(230, 211, 232, 0.6);
+  border-radius: 999px;
+  color: var(--lilac);
+  font-weight: 700;
+  text-decoration: none;
+}
+.nav-lang a:hover { border-color: var(--lilac); color: var(--white); background: rgba(230, 211, 232, 0.1); text-decoration: none; }
+.nav-lang .flag { width: 17px; height: 17px; flex: none; }
+@media (max-width: 640px) {
+  .topbar nav li:not(.nav-cta):not(.nav-lang) { display: none; }
+  .topbar nav li.nav-lang { display: list-item; }
+  .topbar .hero-bar { padding-left: 16px; padding-right: 12px; gap: 8px; }
+  .topbar .brand { white-space: nowrap; font-size: 1rem; gap: 8px; }
+  .topbar .brand-mark { width: 30px; height: 30px; }
+  .topbar nav ul { gap: 10px; }
+  .nav-lang a { font-size: 0.86rem; padding: 6px 12px; }
+  .nav-cta a { padding: 7px 14px; font-size: 0.9rem; }
+}
