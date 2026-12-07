@@ -643,3 +643,34 @@ nav a:hover { color: var(--white); text-decoration: underline; }
   .nav-lang a { font-size: 0.86rem; padding: 6px 12px; }
   .nav-cta a { padding: 7px 14px; font-size: 0.9rem; }
 }
+.btn-icon { display: inline-flex; align-items: center; justify-content: center; gap: 9px; }
+.btn-icon svg { width: 1.15em; height: 1.15em; flex: none; }
+.contact-email { line-height: 1.9; }
+.fee-panel .btn-icon { display: flex; align-items: center; justify-content: center; gap: 9px; }
+
+/* Meet Gabriel strip (after the landing section) */
+.meet { padding: clamp(36px, 5vw, 56px) 0 0; }
+.meet-inner {
+  display: flex; align-items: center; gap: clamp(20px, 3vw, 32px);
+  padding-bottom: clamp(36px, 5vw, 56px);
+  border-bottom: 1px solid rgba(43, 34, 51, 0.12);
+}
+.meet-photo {
+  width: 120px; height: 120px; flex: none;
+  border-radius: 50%; object-fit: cover; object-position: 50% 18%;
+  -webkit-user-drag: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; pointer-events: none;
+}
+.meet-text { max-width: 60ch; }
+.meet-title { font-family: var(--display); font-weight: 700; font-size: 1.45rem; color: var(--ink); margin: 0 0 0.25em; }
+.meet-text p { margin-bottom: 0.4em; color: var(--slate); }
+.meet-link { font-family: var(--display); font-weight: 700; color: var(--heather); }
+#support { padding-top: clamp(40px, 5vw, 64px); }
+@media (max-width: 640px) {
+  .meet-inner { align-items: flex-start; gap: 16px; }
+  .meet-photo { width: 76px; height: 76px; margin-top: 4px; }
+  .meet-title { font-size: 1.25rem; }
+  .meet-text p { font-size: 1rem; }
+}
+.meet-text .meet-title { color: var(--ink); }
+.meet-text { max-width: none; }
+.meet-text p { max-width: none; }
